@@ -1,0 +1,10 @@
+{
+  "login_url": "https://www.saucedemo.com/",
+  "username_selector": "#user-name",
+  "password_selector": "#password",
+  "submit_selector": "#login-button",
+  "post_login_wait_for_url": "**/inventory.html",
+  "username_env": "DOM_USERNAME",
+  "password_env": "DOM_PASSWORD",
+  "extra_wait_ms": 1200
+}

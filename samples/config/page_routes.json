@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "name": "login",
+      "url": "https://www.saucedemo.com/",
+      "keywords": [
+        "login",
+        "username",
+        "password",
+        "error"
+      ]
+    },
+    {
+      "name": "inventory",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "keywords": [
+        "inventory",
+        "products",
+        "add to cart",
+        "cart"
+      ]
+    },
+    {
+      "name": "cart",
+      "url": "https://www.saucedemo.com/cart.html",
+      "keywords": [
+        "cart",
+        "checkout",
+        "remove"
+      ]
+    },
+    {
+      "name": "checkout",
+      "url": "https://www.saucedemo.com/checkout-step-one.html",
+      "keywords": [
+        "first name",
+        "last name",
+        "postal code",
+        "continue"
+      ]
+    },
+    {
+      "name": "complete",
+      "url": "https://www.saucedemo.com/checkout-complete.html",
+      "keywords": [
+        "complete",
+        "thank you",
+        "back home"
+      ]
+    }
+  ]
+}
